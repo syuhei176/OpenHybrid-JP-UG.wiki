@@ -25,7 +25,13 @@ nvmでNode.jsのv0.12.9を利用するのが良い。
 
 Arduino YUMとシリアルポートで通信する例：https://github.com/openhybrid/object/blob/master/hardwareInterfaces/arduinoYun/index.js
 
-## objects
+## オブジェクトとマーカ
+
+基本的には以下のURL通りだが、
+
+http://openhybrid.org/adding-object-and-marker.html
+
+Vufoiraからダウンロードしたzipと、マーカの元画像を両方、順番に、object serverにアップロードしないといけない。
 
 ## interface
 
