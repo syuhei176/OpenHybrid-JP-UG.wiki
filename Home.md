@@ -49,5 +49,6 @@ github:https://github.com/openhybrid/editor
 
 iOS用のエディタ、[QRリーダ](https://github.com/openhybrid/ofxQCAR)を[Android向けに移植できない問題](http://forum.openhybrid.org/t/reality-editor-source-availability-android-version/237)で、iOSのみの提供らしい。
 
+最初使い方に戸惑う、objectサーバはUDP通信によって自動認識する。
 
 
