@@ -19,6 +19,8 @@ nvmでNode.jsのv0.12.9を利用するのが良い。
 
 ## dataPointInterfaces
 
+データポイントをつなぐモードで表示されるUI
+
 ## hardwareInterfaces
 
 ハードウェアとのインターフェース。
@@ -35,7 +37,14 @@ Vufoiraからダウンロードしたzipと、マーカの元画像を両方、�
 
 ## interface
 
-ARで表示するUser Interface。HTML/CSS+JSで開発する
+ARで表示するUser Interface。HTML/CSS+JSで開発する。
+objectIO.jsで定義されている、HybridObjectというObjectを使って実装する。
+
+|メソッド名|内容|
+|:-----------|------------:|:------------:|
+|write|HybridObjectに対して、データを書き込む|
+|readRequest|HybridObjectからデータを読み込み要求を行う|
+|read|HybridObjectからデータを読む|
 
 # HybridObject
 
