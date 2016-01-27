@@ -46,6 +46,15 @@ objectIO.jsで定義されている、HybridObjectというObjectを使って実
 |readRequest|HybridObjectからデータを読み込み要求を行う|
 |read|HybridObjectからデータを読む|
 
+
+write時に設定するwriteModeの意味
+
+- Mode "f": 0から1の間の浮動小数
+- Mode "d": 0か1のブーリアン値
+- Mode "p": 浮動小数でのインクリメント
+- Mode "n": 浮動小数でのデクリメント
+
+
 # HybridObject
 
 ハードウェア側のSDK。Arduino YUM用がある。
